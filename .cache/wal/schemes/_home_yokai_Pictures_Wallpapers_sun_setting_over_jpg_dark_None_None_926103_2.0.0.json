@@ -1,0 +1,28 @@
+{
+    "checksum": "62aa50087e285b4751e1523dc79b6e0e",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/sun_setting_over.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#110907",
+        "foreground": "#c3c1c1",
+        "cursor": "#c3c1c1"
+    },
+    "colors": {
+        "color0": "#110907",
+        "color1": "#AB3403",
+        "color2": "#BC4104",
+        "color3": "#D95101",
+        "color4": "#F56E01",
+        "color5": "#FF8F01",
+        "color6": "#FFA801",
+        "color7": "#c3c1c1",
+        "color8": "#6a5c56",
+        "color9": "#AB3403",
+        "color10": "#BC4104",
+        "color11": "#D95101",
+        "color12": "#F56E01",
+        "color13": "#FF8F01",
+        "color14": "#FFA801",
+        "color15": "#c3c1c1"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "checksum": "7fadc84aad78315ef564a76c91b375de",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/forest.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#101010",
+        "foreground": "#c3c3c3",
+        "cursor": "#c3c3c3"
+    },
+    "colors": {
+        "color0": "#101010",
+        "color1": "#7E828A",
+        "color2": "#8A8D96",
+        "color3": "#989BA4",
+        "color4": "#9EA1AA",
+        "color5": "#ADB0B8",
+        "color6": "#B9BCC2",
+        "color7": "#c3c3c3",
+        "color8": "#6c5959",
+        "color9": "#7E828A",
+        "color10": "#8A8D96",
+        "color11": "#989BA4",
+        "color12": "#9EA1AA",
+        "color13": "#ADB0B8",
+        "color14": "#B9BCC2",
+        "color15": "#c3c3c3"
+    }
+}

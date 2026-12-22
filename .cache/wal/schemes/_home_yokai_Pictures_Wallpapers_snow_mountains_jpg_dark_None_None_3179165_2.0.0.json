@@ -1,0 +1,28 @@
+{
+    "checksum": "4217553cd9e2b02115b63ffd90e5bf9d",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/snow_mountains.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#161027",
+        "foreground": "#c4c3c9",
+        "cursor": "#c4c3c9"
+    },
+    "colors": {
+        "color0": "#161027",
+        "color1": "#897199",
+        "color2": "#977BA0",
+        "color3": "#C37E81",
+        "color4": "#7F819D",
+        "color5": "#A08DA5",
+        "color6": "#AE90A9",
+        "color7": "#c4c3c9",
+        "color8": "#655f75",
+        "color9": "#897199",
+        "color10": "#977BA0",
+        "color11": "#C37E81",
+        "color12": "#7F819D",
+        "color13": "#A08DA5",
+        "color14": "#AE90A9",
+        "color15": "#c4c3c9"
+    }
+}

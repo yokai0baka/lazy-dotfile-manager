@@ -1,0 +1,28 @@
+{
+    "checksum": "186e2487ce29cca65ddcb383e2ff6297",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/autumn_forest.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#1d0f23",
+        "foreground": "#c6c3c8",
+        "cursor": "#c6c3c8"
+    },
+    "colors": {
+        "color0": "#1d0f23",
+        "color1": "#C37C88",
+        "color2": "#6987B4",
+        "color3": "#6D92C4",
+        "color4": "#9C99AF",
+        "color5": "#CB8A8F",
+        "color6": "#ABB0CA",
+        "color7": "#c6c3c8",
+        "color8": "#6d5e74",
+        "color9": "#C37C88",
+        "color10": "#6987B4",
+        "color11": "#6D92C4",
+        "color12": "#9C99AF",
+        "color13": "#CB8A8F",
+        "color14": "#ABB0CA",
+        "color15": "#c6c3c8"
+    }
+}

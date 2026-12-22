@@ -1,0 +1,28 @@
+{
+    "checksum": "d298b172bc13d5af7a9ef02cc5232549",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/ginkei.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#150915",
+        "foreground": "#c4c1c4",
+        "cursor": "#c4c1c4"
+    },
+    "colors": {
+        "color0": "#150915",
+        "color1": "#627489",
+        "color2": "#91738C",
+        "color3": "#738998",
+        "color4": "#72B8CA",
+        "color5": "#9498A3",
+        "color6": "#B0ACB3",
+        "color7": "#c4c1c4",
+        "color8": "#6c586c",
+        "color9": "#627489",
+        "color10": "#91738C",
+        "color11": "#738998",
+        "color12": "#72B8CA",
+        "color13": "#9498A3",
+        "color14": "#B0ACB3",
+        "color15": "#c4c1c4"
+    }
+}

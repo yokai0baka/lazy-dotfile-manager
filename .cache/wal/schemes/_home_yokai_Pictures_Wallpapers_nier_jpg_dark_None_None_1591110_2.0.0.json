@@ -1,0 +1,28 @@
+{
+    "checksum": "bae6cc9975665fbf4ebf10abcdb41a61",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/nier.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#0d1f1f",
+        "foreground": "#c2c7c7",
+        "cursor": "#c2c7c7"
+    },
+    "colors": {
+        "color0": "#0d1f1f",
+        "color1": "#6E5D50",
+        "color2": "#97562B",
+        "color3": "#8D7460",
+        "color4": "#A98F75",
+        "color5": "#C9A07B",
+        "color6": "#717F88",
+        "color7": "#c2c7c7",
+        "color8": "#5c7171",
+        "color9": "#6E5D50",
+        "color10": "#97562B",
+        "color11": "#8D7460",
+        "color12": "#A98F75",
+        "color13": "#C9A07B",
+        "color14": "#717F88",
+        "color15": "#c2c7c7"
+    }
+}

@@ -1,0 +1,14 @@
+#!/bin/sh
+# ~/.local/bin/wallpaper-picker
+dir="${1:-$HOME/Pictures/Wallpapers}"
+
+file=$(nsxiv -t -o "$dir"/* | head -n1)
+[ -n "$file" ] || exit 0
+file=$(realpath "$file")
+
+wal -n -i "$file"
+xrdb -merge ~/.cache/wal/colors.Xresources
+dunstctl reload
+cp -f "$file" ~/.config/rofi/rofi.png
+awww img "$file" --transition-type fade
+notify-send "Wallpaper" "$(basename "$file")" 2>/dev/null

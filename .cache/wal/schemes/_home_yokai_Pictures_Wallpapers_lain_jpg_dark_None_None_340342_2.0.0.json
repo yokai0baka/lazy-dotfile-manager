@@ -1,0 +1,28 @@
+{
+    "checksum": "93b3a414ed559f49208e0db99b660b54",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/lain.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#1a1616",
+        "foreground": "#c5c4c4",
+        "cursor": "#c5c4c4"
+    },
+    "colors": {
+        "color0": "#1a1616",
+        "color1": "#9EA1B1",
+        "color2": "#AAAAB4",
+        "color3": "#C4BEBB",
+        "color4": "#B0B5C8",
+        "color5": "#BDC2D3",
+        "color6": "#C8CBD8",
+        "color7": "#c5c4c4",
+        "color8": "#725e5e",
+        "color9": "#9EA1B1",
+        "color10": "#AAAAB4",
+        "color11": "#C4BEBB",
+        "color12": "#B0B5C8",
+        "color13": "#BDC2D3",
+        "color14": "#C8CBD8",
+        "color15": "#c5c4c4"
+    }
+}

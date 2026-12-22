@@ -1,0 +1,28 @@
+{
+    "checksum": "ea08bffd44bfe70e3fb0bf4fb43be7db",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/lighthouse.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#261910",
+        "foreground": "#c8c5c3",
+        "cursor": "#c8c5c3"
+    },
+    "colors": {
+        "color0": "#261910",
+        "color1": "#6A6655",
+        "color2": "#706953",
+        "color3": "#8F6735",
+        "color4": "#897855",
+        "color5": "#9F9067",
+        "color6": "#CCAF6B",
+        "color7": "#c8c5c3",
+        "color8": "#74685f",
+        "color9": "#6A6655",
+        "color10": "#706953",
+        "color11": "#8F6735",
+        "color12": "#897855",
+        "color13": "#9F9067",
+        "color14": "#CCAF6B",
+        "color15": "#c8c5c3"
+    }
+}
