@@ -1,6 +1,0 @@
-* {
-    wal-bg: {background};
-    wal-fg: {foreground};
-    wal-accent: {color6};
-    wal-border: {color4};
-}

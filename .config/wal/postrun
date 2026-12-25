@@ -1,7 +1,0 @@
-#!/bin/sh
-pkill -SIGUSR2 waybar
-
-pywalfox update
-
-mkdir -p ~/.config/zed/themes
-cp ~/.config/wal/templates/zed-wal.json ~/.config/zed/themes/wal.json
