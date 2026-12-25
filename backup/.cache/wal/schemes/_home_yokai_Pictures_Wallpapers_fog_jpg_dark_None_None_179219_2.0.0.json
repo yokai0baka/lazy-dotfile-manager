@@ -1,0 +1,28 @@
+{
+    "checksum": "8fdb723b684de42d5c2ca67ec5cc578e",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/fog.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#23242b",
+        "foreground": "#c8c8ca",
+        "cursor": "#c8c8ca"
+    },
+    "colors": {
+        "color0": "#23242b",
+        "color1": "#606062",
+        "color2": "#626164",
+        "color3": "#656465",
+        "color4": "#686768",
+        "color5": "#6F6B6D",
+        "color6": "#837B79",
+        "color7": "#c8c8ca",
+        "color8": "#67677d",
+        "color9": "#606062",
+        "color10": "#626164",
+        "color11": "#656465",
+        "color12": "#686768",
+        "color13": "#6F6B6D",
+        "color14": "#837B79",
+        "color15": "#c8c8ca"
+    }
+}

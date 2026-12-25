@@ -1,0 +1,28 @@
+{
+    "checksum": "5e7f902ee3d13814b65d3501bce53551",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/a_wooded_landscape.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#1e1b0d",
+        "foreground": "#c6c6c2",
+        "cursor": "#c6c6c2"
+    },
+    "colors": {
+        "color0": "#1e1b0d",
+        "color1": "#847751",
+        "color2": "#958E6C",
+        "color3": "#788E98",
+        "color4": "#B0AB95",
+        "color5": "#99A3A1",
+        "color6": "#C6BB9E",
+        "color7": "#c6c6c2",
+        "color8": "#706d5c",
+        "color9": "#847751",
+        "color10": "#958E6C",
+        "color11": "#788E98",
+        "color12": "#B0AB95",
+        "color13": "#99A3A1",
+        "color14": "#C6BB9E",
+        "color15": "#c6c6c2"
+    }
+}

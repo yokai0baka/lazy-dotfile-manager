@@ -1,0 +1,28 @@
+{
+    "checksum": "f79385cd19b3c1c43b0c9c292a852155",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/landscape.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#13262e",
+        "foreground": "#c4c8ca",
+        "cursor": "#c4c8ca"
+    },
+    "colors": {
+        "color0": "#13262e",
+        "color1": "#114F93",
+        "color2": "#216DA6",
+        "color3": "#5277A1",
+        "color4": "#3088AF",
+        "color5": "#5493A2",
+        "color6": "#5F9AC5",
+        "color7": "#c4c8ca",
+        "color8": "#637179",
+        "color9": "#114F93",
+        "color10": "#216DA6",
+        "color11": "#5277A1",
+        "color12": "#3088AF",
+        "color13": "#5493A2",
+        "color14": "#5F9AC5",
+        "color15": "#c4c8ca"
+    }
+}

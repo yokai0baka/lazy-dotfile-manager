@@ -1,0 +1,28 @@
+{
+    "checksum": "69e29d682b961693af848fd72313cffc",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/down_the_river.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#211f19",
+        "foreground": "#c7c7c5",
+        "cursor": "#c7c7c5"
+    },
+    "colors": {
+        "color0": "#211f19",
+        "color1": "#9CB2A8",
+        "color2": "#ADC3BB",
+        "color3": "#CACDB6",
+        "color4": "#9EC4C1",
+        "color5": "#B2CDC9",
+        "color6": "#D0D9D8",
+        "color7": "#c7c7c5",
+        "color8": "#767160",
+        "color9": "#9CB2A8",
+        "color10": "#ADC3BB",
+        "color11": "#CACDB6",
+        "color12": "#9EC4C1",
+        "color13": "#B2CDC9",
+        "color14": "#D0D9D8",
+        "color15": "#c7c7c5"
+    }
+}

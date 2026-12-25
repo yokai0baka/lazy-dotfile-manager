@@ -1,0 +1,25 @@
+sw_volume: 100
+audio_device_state:1:my_pipewire
+state: pause
+current: 4
+time: 8.264
+random: 1
+repeat: 0
+single: 0
+consume: 1
+crossfade: 0
+mixrampdb: 0
+mixrampdelay: -1
+lastloadedplaylist: 
+playlist_begin
+0:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Them_20Bones_20(2022_20Remaster).mp3
+1:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Dam_20That_20River_20(2022_20Remaster).mp3
+2:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Rain_20When_20I_20Die_20(2022_20Remaster).mp3
+3:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Down_20In_20A_20Hole_20(2022_20Remaster).mp3
+4:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Sickman_20(2022_20Remaster).mp3
+5:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Junkhead_20(2022_20Remaster).mp3
+6:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Dirt_20(2022_20Remaster).mp3
+7:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20God_20Smack_20(2022_20Remaster).mp3
+8:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Hate_20To_20Feel_20(2022_20Remaster).mp3
+9:Dirt (2022 Remaster)/Alice_20In_20Chains_20-_20Angry_20Chair_20(2022_20Remaster).mp3
+playlist_end

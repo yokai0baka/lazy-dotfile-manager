@@ -1,0 +1,28 @@
+{
+    "checksum": "41ac7b0edbd80d39a686960ab5acb23c",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/escape.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#16200e",
+        "foreground": "#c4c7c2",
+        "cursor": "#c4c7c2"
+    },
+    "colors": {
+        "color0": "#16200e",
+        "color1": "#1260A7",
+        "color2": "#5476A4",
+        "color3": "#6E89B1",
+        "color4": "#A19FB1",
+        "color5": "#AEB0C5",
+        "color6": "#C6BAC2",
+        "color7": "#c4c7c2",
+        "color8": "#66725d",
+        "color9": "#1260A7",
+        "color10": "#5476A4",
+        "color11": "#6E89B1",
+        "color12": "#A19FB1",
+        "color13": "#AEB0C5",
+        "color14": "#C6BAC2",
+        "color15": "#c4c7c2"
+    }
+}

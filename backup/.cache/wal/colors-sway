@@ -1,0 +1,21 @@
+set $wallpaper /home/yokai/Pictures/Wallpapers/fog_hill.jpg
+
+set $background #0f1822
+set $foreground #c3c5c7
+
+set $color0 #0f1822
+set $color1 #364D45
+set $color2 #566D53
+set $color3 #66803F
+set $color4 #73896C
+set $color5 #86926E
+set $color6 #7C9383
+set $color7 #c3c5c7
+set $color8 #5e6773
+set $color9 #364D45
+set $color10 #566D53
+set $color11 #66803F
+set $color12 #73896C
+set $color13 #86926E
+set $color14 #7C9383
+set $color15 #c3c5c7

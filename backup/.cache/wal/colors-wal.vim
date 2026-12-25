@@ -1,0 +1,23 @@
+" Special
+let wallpaper  = "/home/yokai/Pictures/Wallpapers/fog_hill.jpg"
+let background = "#0f1822"
+let foreground = "#c3c5c7"
+let cursor     = "#c3c5c7"
+
+" Colors
+let color0  = "#0f1822"
+let color1  = "#364D45"
+let color2  = "#566D53"
+let color3  = "#66803F"
+let color4  = "#73896C"
+let color5  = "#86926E"
+let color6  = "#7C9383"
+let color7  = "#c3c5c7"
+let color8  = "#5e6773"
+let color9  = "#364D45"
+let color10 = "#566D53"
+let color11 = "#66803F"
+let color12 = "#73896C"
+let color13 = "#86926E"
+let color14 = "#7C9383"
+let color15 = "#c3c5c7"

@@ -1,0 +1,28 @@
+{
+    "checksum": "b7bc21b6a83739419466d6a6a3122421",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/fog_hill.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#0f1822",
+        "foreground": "#c3c5c7",
+        "cursor": "#c3c5c7"
+    },
+    "colors": {
+        "color0": "#0f1822",
+        "color1": "#364D45",
+        "color2": "#566D53",
+        "color3": "#66803F",
+        "color4": "#73896C",
+        "color5": "#86926E",
+        "color6": "#7C9383",
+        "color7": "#c3c5c7",
+        "color8": "#5e6773",
+        "color9": "#364D45",
+        "color10": "#566D53",
+        "color11": "#66803F",
+        "color12": "#73896C",
+        "color13": "#86926E",
+        "color14": "#7C9383",
+        "color15": "#c3c5c7"
+    }
+}

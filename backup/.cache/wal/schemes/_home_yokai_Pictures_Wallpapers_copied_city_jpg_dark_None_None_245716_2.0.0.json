@@ -1,0 +1,28 @@
+{
+    "checksum": "37b689237170c5159cf19355811b6f2b",
+    "wallpaper": "/home/yokai/Pictures/Wallpapers/copied_city.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#191824",
+        "foreground": "#c5c5c8",
+        "cursor": "#c5c5c8"
+    },
+    "colors": {
+        "color0": "#191824",
+        "color1": "#817E82",
+        "color2": "#8E8B8E",
+        "color3": "#A29DA0",
+        "color4": "#B1ABAD",
+        "color5": "#C2BCBE",
+        "color6": "#D4CECF",
+        "color7": "#c5c5c8",
+        "color8": "#636176",
+        "color9": "#817E82",
+        "color10": "#8E8B8E",
+        "color11": "#A29DA0",
+        "color12": "#B1ABAD",
+        "color13": "#C2BCBE",
+        "color14": "#D4CECF",
+        "color15": "#c5c5c8"
+    }
+}
